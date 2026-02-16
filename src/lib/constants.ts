@@ -1,0 +1,98 @@
+import { Genre, Mood } from "@/types";
+
+export const GENRES: Genre[] = [
+  { id: 28, name: "Action", slug: "action" },
+  { id: 12, name: "Adventure", slug: "adventure" },
+  { id: 16, name: "Animation", slug: "animation" },
+  { id: 35, name: "Comedy", slug: "comedy" },
+  { id: 80, name: "Crime", slug: "crime" },
+  { id: 99, name: "Documentary", slug: "documentary" },
+  { id: 18, name: "Drama", slug: "drama" },
+  { id: 10751, name: "Family", slug: "family" },
+  { id: 14, name: "Fantasy", slug: "fantasy" },
+  { id: 36, name: "History", slug: "history" },
+  { id: 27, name: "Horror", slug: "horror" },
+  { id: 10402, name: "Music", slug: "music" },
+  { id: 9648, name: "Mystery", slug: "mystery" },
+  { id: 10749, name: "Romance", slug: "romance" },
+  { id: 878, name: "Sci-Fi", slug: "sci-fi" },
+  { id: 53, name: "Thriller", slug: "thriller" },
+  { id: 10752, name: "War", slug: "war" },
+  { id: 37, name: "Western", slug: "western" },
+];
+
+export const MOODS: Mood[] = [
+  {
+    slug: "feel-good",
+    name: "Feel Good",
+    description: "Warm your heart",
+    gradient: "from-amber-500 to-orange-600",
+    emoji: "☀️",
+    keywords: ["heartwarming", "uplifting", "comedy", "wholesome"],
+  },
+  {
+    slug: "mind-bending",
+    name: "Mind Bending",
+    description: "Twist your brain",
+    gradient: "from-violet-500 to-purple-700",
+    emoji: "🌀",
+    keywords: ["psychological", "thriller", "mystery", "complex"],
+  },
+  {
+    slug: "ugly-cry",
+    name: "Ugly Cry",
+    description: "Let it all out",
+    gradient: "from-blue-400 to-cyan-600",
+    emoji: "💧",
+    keywords: ["emotional", "drama", "tragedy", "moving"],
+  },
+  {
+    slug: "edge-of-seat",
+    name: "Edge of Seat",
+    description: "Pure adrenaline",
+    gradient: "from-red-500 to-rose-700",
+    emoji: "⚡",
+    keywords: ["action", "thriller", "suspense", "intense"],
+  },
+  {
+    slug: "cozy-night",
+    name: "Cozy Night",
+    description: "Something gentle",
+    gradient: "from-emerald-400 to-teal-600",
+    emoji: "🌙",
+    keywords: ["slice of life", "romance", "gentle", "relaxing"],
+  },
+  {
+    slug: "epic-adventure",
+    name: "Epic Journey",
+    description: "Grand worlds",
+    gradient: "from-yellow-500 to-amber-700",
+    emoji: "🗺️",
+    keywords: ["adventure", "fantasy", "epic", "journey"],
+  },
+  {
+    slug: "dark-deep",
+    name: "Dark & Deep",
+    description: "Explore shadows",
+    gradient: "from-gray-600 to-gray-900",
+    emoji: "🖤",
+    keywords: ["dark", "psychological", "noir", "mature"],
+  },
+  {
+    slug: "laugh-out-loud",
+    name: "Laugh Out Loud",
+    description: "No thoughts, just vibes",
+    gradient: "from-pink-400 to-fuchsia-600",
+    emoji: "😂",
+    keywords: ["comedy", "parody", "funny", "lighthearted"],
+  },
+];
+
+export const RATING_SOURCES = {
+  imdb: { label: "IMDb", maxScore: 10, color: "#F5C518", icon: "⭐" },
+  rottentomatoes: { label: "Rotten Tomatoes", maxScore: 100, color: "#FA320A", icon: "🍅" },
+  metacritic: { label: "Metacritic", maxScore: 100, color: "#FFCC34", icon: "Ⓜ️" },
+  tmdb: { label: "TMDB", maxScore: 10, color: "#01D277", icon: "🎬" },
+  mal: { label: "MAL", maxScore: 10, color: "#2E51A2", icon: "📊" },
+  anilist: { label: "AniList", maxScore: 100, color: "#02A9FF", icon: "📋" },
+} as const;
